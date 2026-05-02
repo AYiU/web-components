@@ -2,14 +2,15 @@ import Link from "next/link";
 
 type OptionalLinkProps = {
   href?: string;
+  passHref?: boolean;
   children: React.ReactNode;
   className?: string;
 };
 
-export function OptionalLink({ href, children, ...props }: OptionalLinkProps) {
+export function OptionalLink({ href, passHref, children, ...props }: OptionalLinkProps) {
   if (href) {
     return (
-      <Link href={href} {...props}>
+      <Link href={href} passHref={passHref} {...props}>
         {children}
       </Link>
     );

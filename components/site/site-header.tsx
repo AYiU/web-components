@@ -108,18 +108,21 @@ type SiteHeaderProps = {
 
 export function SiteHeader({ siteName, menu, right }: SiteHeaderProps) {
   return (
-    <header className="flex w-full shrink-0 items-center px-4 md:px-6 py-4 min-h-[68px] border-b">
+    <div className="flex w-full shrink-0 items-center px-4 md:px-6 py-4 min-h-[68px] border-b">
       <Sheet>
         <SheetTrigger asChild>
-          <Button size="icon" className="lg:hidden">
-            <MenuIcon className="h-6 w-6 " />
+          <Button size="icon" variant={"outline"} className="lg:hidden">
+            <div>
+              <MenuIcon className="h-6 w-6 " />
+            </div>
             <span className="sr-only">Toggle navigation menu</span>
           </Button>
         </SheetTrigger>
-        <SheetHeader>
-          <SheetTitle>&nbsp;</SheetTitle>
-        </SheetHeader>
+
         <SheetContent side="left">
+          <SheetHeader>
+            <SheetTitle>&nbsp;</SheetTitle>
+          </SheetHeader>
           <Link href="/" prefetch={false}>
             {siteName}
             <span className="sr-only">{siteName}</span>
@@ -155,7 +158,7 @@ export function SiteHeader({ siteName, menu, right }: SiteHeaderProps) {
           </div>
         </SheetContent>
       </Sheet>
-      <Link href="/" className="text-lg mr-6 hidden lg:flex" prefetch={false}>
+      <Link href="/" className="text-lg mr-6 hidden lg:flex">
         {siteName}
         <span className="sr-only">{siteName}</span>
       </Link>
@@ -167,8 +170,9 @@ export function SiteHeader({ siteName, menu, right }: SiteHeaderProps) {
           ))}
         </NavigationMenuList>
       </NavigationMenu>
+
       <div className="ml-auto flex gap-2">{right}</div>
-    </header>
+    </div>
   );
 }
 
