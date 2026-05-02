@@ -7,7 +7,7 @@ import {
   Pagination as PaginationMain,
   PaginationNext,
   PaginationPrevious,
-} from "@/components/ui/pagination";
+} from "../ui/pagination";
 import { paginationCal } from "./functions";
 
 type PaginationProps = {
