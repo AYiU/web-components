@@ -25,7 +25,9 @@
     }
   },
   "include": [
-    "./exports.ts", 
+    "./exports.ts",
+    "./components/**/*.ts",
+    "./components/**/*.tsx"
   ], 
   
 }

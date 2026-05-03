@@ -3,12 +3,23 @@
   "description": "A collection of web components for Me",
   "version": "0.10.1",
   "private": false,
-  "main": "./dist/exports.js",
-  "files": [
-    "./dist"
-  ],
   "exports": {
-    ".": "./dist/exports.js"
+    ".": "./dist/exports.js",
+    "./breadcrumb": "./dist/components/breadcrumb/breadcrumb.js",
+    "./button/loading-button": "./dist/components/button/loading-button.js",
+    "./button/state-button": "./dist/components/button/state-button.js",
+    "./if": "./dist/components/if/if.js",
+    "./if-else": "./dist/components/if/if-else.js",
+    "./layout/grid-layout": "./dist/components/layout/grid-layout.js",
+    "./link-list-group": "./dist/components/link-list-group/link-list-group.js",
+    "./loading-animation": "./dist/components/loading-animation/loading-animation.js",
+    "./mi-card": "./dist/components/mi-ui/mi-card.js",
+    "./mi-input": "./dist/components/mi-ui/mi-input.js",
+    "./optional-link": "./dist/components/optional-link/optional-link.js",
+    "./pagination": "./dist/components/pagination/pagination.js",
+    "./pagination-client": "./dist/components/pagination/pagination-client.js",
+    "./site-header": "./dist/components/site/site-header",
+    "./types": "./dist/components/types.js"
   },
   "scripts": {
     "dev": "next dev --turbopack -p 5011",
